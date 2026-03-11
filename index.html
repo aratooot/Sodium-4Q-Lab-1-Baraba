@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Grocery ni Aling Nena</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Ara">
+</head>
+
+<body>
+    <h2>Grocery ni Aling Nena!</h2>
+
+    <form name="checkout-form" action="checkout.html">
+
+        <label for="customer">Enter your name:</label>
+        <input type="text" name="customer" id="customer" required>
+        <br><br>
+
+        <h3>Sodas:</h3>
+        <label for="cokeSoda">Coke (₱20):</label>
+        <input type="number" name="cokeSoda" id="cokeSoda" value="0" min="0" max="100">
+        <br><br>
+
+        <label for="pepsiSoda">Pepsi (₱20):</label>
+        <input type="number" name="pepsiSoda" id="pepsiSoda" value="0" min="0" max="100">
+        <br><br>
+
+        <label for="money">Money for payment:</label>
+        <input type="number" name="money" id="money" required>
+        <br><br>
+
+        <button type="submit">Checkout</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>
